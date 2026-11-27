@@ -1,5 +1,7 @@
+cat << 'EOF' > .gitignore
 Objects/
 Listings/
+DebugConfig/
 *.axf
 *.d
 *.crf
@@ -12,3 +14,5 @@ Listings/
 *.uvguix.*
 *.bak
 .DS_Store
+EOF
+
