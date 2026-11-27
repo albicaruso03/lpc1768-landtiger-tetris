@@ -1,0 +1,14 @@
+Objects/
+Listings/
+*.axf
+*.d
+*.crf
+*.o
+*.htm
+*.map
+*.lnp
+*.sct
+*.dep
+*.uvguix.*
+*.bak
+.DS_Store
